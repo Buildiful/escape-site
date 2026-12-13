@@ -1,0 +1,1 @@
+(() => {let theme='light',sound='on';try{theme=localStorage.getItem('escape-site.theme')==='dark'?'dark':'light';sound=localStorage.getItem('escape-site.sound')==='off'?'off':'on';}catch(_){}document.documentElement.dataset.theme=theme;document.documentElement.dataset.sound=sound;})();
