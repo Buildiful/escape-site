@@ -4,7 +4,7 @@ Solve puzzles and find your way out. Escape Site is a free browser-based game wi
 
 ## Play
 
-Open [Escape Site](https://buildiful.github.io/escape-site/). Solve each clue and go to the corresponding page. Game progress stays in the current browser tab. Theme and sound preferences are stored locally. The game is untimed, but records elapsed time for the final result.
+Open [Escape Site](https://buildiful.github.io/escape-site/). Solve each clue and go to the corresponding page. Game progress stays in the current browser tab. Theme and sound preferences are stored locally. Scene sound effects are original, synthesized audio bundled with the game. If a browser blocks automatic sound playback, a scene cue can start on the next interaction. The game is untimed, but records elapsed time for the final result.
 
 ## Run locally
 
@@ -16,4 +16,4 @@ See [Privacy](privacy.html) and [Analytics](ANALYTICS.md). The supplied Buildifu
 
 ## License
 
-MIT for application source and original game content. Buildiful® trademarks and official brand assets are excluded; see [TRADEMARKS.md](TRADEMARKS.md).
+MIT for application source and original game content, including the scene audio. Buildiful® trademarks and official brand assets are excluded; see [TRADEMARKS.md](TRADEMARKS.md).
